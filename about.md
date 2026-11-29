@@ -1,12 +1,20 @@
-\# About My Project
+\## Technologies Used
 
 
 
-This is my first GitHub collaboration project.
+\- Git
+
+\- GitHub
+
+\- HTML
+
+\- CSS
 
 
 
-I am learning GitHub branching, merging, and pull requests.
+\## Learning Goals
 
 
+
+To understand version control and collaborate using GitHub.
 
